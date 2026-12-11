@@ -1073,7 +1073,7 @@ src="https://www.facebook.com/tr?id=3769828143186421&ev=PageView&noscript=1"
     function handleScroll() {
         if (hiddenForever) return;
         const scrollDistance = document.documentElement.scrollHeight - window.innerHeight;
-        const fifteenPercent = scrollDistance * 0.15;
+        const fifteenPercent = scrollDistance * 0.30;
 
         if (window.scrollY > fifteenPercent) {
             stickyCTA.classList.add("show");
