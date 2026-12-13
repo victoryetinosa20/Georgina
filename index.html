@@ -1054,53 +1054,7 @@ src="https://www.facebook.com/tr?id=3769828143186421&ev=PageView&noscript=1"
 
     
 
-    <div id="sticky-cta">
-    <a href="#buy" class="cta-btn">YES - MAKE ME THE SAFE CHOICE →</a>
-</div>
- 
-    <script>
-    const triggerSection = document.getElementById("cta-trigger");
-    const stickyCTA = document.getElementById("sticky-cta");
-    let hiddenForever = false;
 
-    function hideForever() {
-        hiddenForever = true;
-        stickyCTA.classList.remove("show");
-        if (observer) observer.disconnect();
-    }
-
-    function handleScroll() {
-        if (hiddenForever) return;
-        const scrollDistance = document.documentElement.scrollHeight - window.innerHeight;
-        const fifteenPercent = scrollDistance * 0.30;
-
-        if (window.scrollY > fifteenPercent) {
-            stickyCTA.classList.add("show");
-        } else {
-            stickyCTA.classList.remove("show");
-        }
-    }
-
-    const observer = new IntersectionObserver(
-        (entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    hideForever();
-                }
-            });
-        },
-        { threshold: 0.2 }
-    );
-
-    if (triggerSection) {
-        observer.observe(triggerSection);
-    }
-
-    stickyCTA.addEventListener("click", hideForever);
-    window.addEventListener("scroll", handleScroll);
-    window.addEventListener("resize", handleScroll);
-    handleScroll();
-</script>
 
 
     
